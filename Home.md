@@ -7,11 +7,11 @@ The *BasicScriptingLanguage* was created to provide a quick, dirty, yet simple w
 *BasicScriptFiles* have a header ( `#BasicScriptFile` ) at the beginning that distinguishes them from normal text files. So in theory, you could create your scripts in Notepad, save them as .txt's, and run them as follows. But I recommend using the format, .bsl, to provide support for the editor's functionality.
 
 ##Hello World Script
-`#BasicScriptFile`
+    #BasicScriptFile
 
-`echo|"Hello world!"`
+    echo|"Hello world!"
 
-`wait`
+    wait
 
 That's it! This writes "Hello world!" to the standard output. For more information, see the Script Examples page and the Command Reference page.
 
